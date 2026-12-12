@@ -1,0 +1,9 @@
+{
+  "name": "learning-companion",
+  "version": "0.5.4",
+  "description": "Evidence-informed, low-pressure learning companion.",
+  "author": {
+    "name": "MagicCandy66"
+  },
+  "license": "MIT"
+}
