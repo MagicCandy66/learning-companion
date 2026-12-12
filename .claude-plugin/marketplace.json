@@ -1,0 +1,14 @@
+{
+  "name": "learning-companion-marketplace",
+  "owner": {
+    "name": "MagicCandy66"
+  },
+  "description": "Learning Companion Skills",
+  "plugins": [
+    {
+      "name": "learning-companion",
+      "source": "./",
+      "description": "Evidence-informed, low-pressure AI learning companion."
+    }
+  ]
+}
