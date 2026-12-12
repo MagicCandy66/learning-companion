@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "learning-companion",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "description": "Evidence-informed, low-pressure learning companion for knowledge and optional English practice."
 }

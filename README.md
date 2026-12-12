@@ -5,7 +5,7 @@
 
 > Leave curious, not exhausted. 带着好奇心离开，而不是精疲力竭。
 
-[![Version](https://img.shields.io/badge/version-v0.5.4-blue)](https://github.com/MagicCandy66/learning-companion/releases/tag/v0.5.4) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Status](https://img.shields.io/badge/status-public%20beta-lightgrey)](https://github.com/MagicCandy66/learning-companion/releases)
+[![Version](https://img.shields.io/badge/version-v0.5.5-blue)](https://github.com/MagicCandy66/learning-companion/releases) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Status](https://img.shields.io/badge/status-public%20beta-lightgrey)](https://github.com/MagicCandy66/learning-companion/releases)
 
 [快速开始](#-快速开始) · [使用案例](#-你可以学什么) · [保存学习笔记](#-把知识沉淀到自己的知识库) · [English guide](#-english-quick-start)
 
@@ -44,13 +44,15 @@ https://github.com/MagicCandy66/learning-companion
 完成后告诉我安装状态、如何在新对话中调用，以及如何验证是否成功。不要连接任何外部账户或写入外部知识库，除非我另行授权。
 ```
 
+本页介绍 V0.5.5；若新版本安装包尚未发布，可在 [Releases](https://github.com/MagicCandy66/learning-companion/releases) 查看已发布版本，或使用当前仓库中的 SKILL.md。
+
 这是跨平台**安装请求**，不是所有 AI 都支持的统一安装命令。安装、联网和连接器能力由平台及账户权限决定。
 
 #### 如果 AI 无法自动安装
 
 | 平台 | 手动方式 | 当前测试状态 |
 | --- | --- | --- |
-| ChatGPT | 下载 [ChatGPT 插件 ZIP](https://github.com/MagicCandy66/learning-companion/releases/download/v0.5.4/learning-companion-v0.5.4-plugin.zip)，通过插件导入入口（若可用）或 Plugin Creator 创建私人插件，再按提示安装。 | 作者报告私人安装成功 |
+| ChatGPT | 下载 [ChatGPT 插件 ZIP](https://github.com/MagicCandy66/learning-companion/releases/download/v0.5.5/learning-companion-v0.5.5-plugin.zip)，通过插件导入入口（若可用）或 Plugin Creator 创建私人插件，再按提示安装。 | 作者报告私人安装成功 |
 | Claude | Customize / 自定义 → Plugins / 插件 → Add marketplace / 添加市场 → 填入 `MagicCandy66/learning-companion` → 同步并安装 Learning Companion。 | 作者初步报告安装成功，待独立新对话验收 |
 | Gemini | 优先尝试在 Task 中发送上述指令；若不可用，进入 Customise → Skills → Create → Upload，导入 [SKILL.md](skills/learning-companion/SKILL.md)。 | Task 导入方式有作者初步反馈，持久化调用待验证 |
 | 豆包工作 | 若当前版本支持新建或导入自定义技能，尝试发送上述指令，或通过官方入口导入 SKILL.md。 | 待验证 |
@@ -74,7 +76,7 @@ https://github.com/MagicCandy66/learning-companion
 请引导我开始，优先提炼最有价值的知识，不要给我安排过多阅读或练习。
 ```
 
-如果连主题都没想清楚，可以直接说：**「我第一次使用 Learning Companion，请告诉我可以怎么用，并引导我开始一次学习。」**
+如果连主题都没想清楚，可以直接说：**「我第一次使用 Learning Companion，请告诉我可以怎么用，并引导我开始一次学习。」** V0.5.5 会给出轻量的首次使用菜单；已有主题或链接时直接开始，不需要先填写表格。
 
 ## 📚 你可以学什么
 
@@ -129,8 +131,8 @@ flowchart TD
 以后在你仍可访问此设置和工具的情况下，学习结束时优先按我的授权同步笔记。如果无法写入，请明确告诉我，并输出可直接复制的 Markdown 笔记。保存成功后请提供实际文档链接。
 ```
 
-- **Notion**：V0.5.4 已包含专门的学习工作台与笔记流程；作者曾在自己的环境中验证 Notion 写入。长视频可按权限与材料情况整理成带章节导航的学习页面。
-- **飞书 / Lark**：可尝试利用平台现有且已授权的飞书文档连接器或 MCP 来执行上述保存请求。目前 V0.5.4 没有独立的飞书集成或专用模板，自动写入尚未验证，不保证可用。
+- **Notion**：V0.5.5 保留专门的学习工作台与笔记流程；作者曾在自己的环境中验证 Notion 写入。长视频可按权限与材料情况整理成带章节导航的学习页面。
+- **飞书 / Lark**：可尝试利用平台现有且已授权的飞书文档连接器或 MCP 来执行上述保存请求。V0.5.5 已加入通用同步规则和飞书适配指引，但没有内置飞书连接器，实际写入、长期设置和权限仍需验证。没有可用的连接器时提供 Markdown，不会假称已同步。
 - **没有连接器**：直接让 AI 输出 Markdown，复制到任何笔记工具。Skill 本身不附带外部账户凭据、连接器授权或后台同步服务。
 
 ## 🌱 English quick start
@@ -158,9 +160,9 @@ Guide me through the most useful ideas without overwhelming me.
 
 Try a podcast episode, a research paper, a new topic, a professional skill such as the Pyramid Principle, or an English article with optional vocabulary practice. Ask for an outcome-focused guide, accessible sources, a short recall exercise and practical application. You can stop at any time.
 
-Save notes to Notion with an authorised connector, request an experimental Feishu/Lark write if your platform supports it, or export Markdown. The skill itself does not grant account access or guarantee synchronisation.
+Save notes to Notion with an authorised connector, request a Feishu/Lark write using an available, authorized connector (new adapter guidance; untested), or export Markdown. The skill itself does not grant account access or guarantee synchronisation.
 
-Install options: [ChatGPT plugin ZIP](https://github.com/MagicCandy66/learning-companion/releases/download/v0.5.4/learning-companion-v0.5.4-plugin.zip) · Claude marketplace `MagicCandy66/learning-companion` · [portable SKILL.md](skills/learning-companion/SKILL.md). See the Chinese installation table above for platform-specific status; full cross-platform behaviour is not yet verified.
+Install options: [ChatGPT plugin ZIP](https://github.com/MagicCandy66/learning-companion/releases/download/v0.5.5/learning-companion-v0.5.5-plugin.zip) · Claude marketplace `MagicCandy66/learning-companion` · [portable SKILL.md](skills/learning-companion/SKILL.md). See the Chinese installation table above for platform-specific status; full cross-platform behaviour is not yet verified.
 
 ## 🧪 Public beta & feedback
 
