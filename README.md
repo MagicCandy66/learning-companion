@@ -7,7 +7,7 @@
 
 [![Version](https://img.shields.io/badge/version-v0.5.5-blue)](https://github.com/MagicCandy66/learning-companion/releases) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Status](https://img.shields.io/badge/status-public%20beta-lightgrey)](https://github.com/MagicCandy66/learning-companion/releases)
 
-[快速开始](#-快速开始) · [使用案例](#-你可以学什么) · [保存学习笔记](#-把知识沉淀到自己的知识库) · [English guide](#-english-quick-start)
+[快速开始](#-快速开始) · [更新技能](#-已安装如何更新-learning-companion) · [使用案例](#-你可以学什么) · [保存学习笔记](#-把知识沉淀到自己的知识库) · [English guide](#-english-quick-start)
 
 ## 为什么需要 Learning Companion？
 
@@ -44,7 +44,7 @@ https://github.com/MagicCandy66/learning-companion
 完成后告诉我安装状态、如何在新对话中调用，以及如何验证是否成功。不要连接任何外部账户或写入外部知识库，除非我另行授权。
 ```
 
-本页介绍 V0.5.5；若新版本安装包尚未发布，可在 [Releases](https://github.com/MagicCandy66/learning-companion/releases) 查看已发布版本，或使用当前仓库中的 SKILL.md。
+本页介绍 V0.5.5 的使用与更新方式。请在 [Releases](https://github.com/MagicCandy66/learning-companion/releases) 查看实际已发布的版本及对应安装包；仓库 main 分支可能比 Release 更新。若需要最新源文件，可使用 [SKILL.md](skills/learning-companion/SKILL.md)。
 
 这是跨平台**安装请求**，不是所有 AI 都支持的统一安装命令。安装、联网和连接器能力由平台及账户权限决定。
 
@@ -52,9 +52,9 @@ https://github.com/MagicCandy66/learning-companion
 
 | 平台 | 手动方式 | 当前测试状态 |
 | --- | --- | --- |
-| ChatGPT | 下载 [ChatGPT 插件 ZIP](https://github.com/MagicCandy66/learning-companion/releases/download/v0.5.5/learning-companion-v0.5.5-plugin.zip)，通过插件导入入口（若可用）或 Plugin Creator 创建私人插件，再按提示安装。 | 作者报告私人安装成功 |
-| Claude | Customize / 自定义 → Plugins / 插件 → Add marketplace / 添加市场 → 填入 `MagicCandy66/learning-companion` → 同步并安装 Learning Companion。 | 作者初步报告安装成功，待独立新对话验收 |
-| Gemini | 优先尝试在 Task 中发送上述指令；若不可用，进入 Customise → Skills → Create → Upload，导入 [SKILL.md](skills/learning-companion/SKILL.md)。 | Task 导入方式有作者初步反馈，持久化调用待验证 |
+| ChatGPT | 下载 [Releases 中的 ChatGPT 插件 ZIP](https://github.com/MagicCandy66/learning-companion/releases)，通过插件导入入口（若可用）或 Plugin Creator 创建私人插件，再按提示安装。 | 作者的私人插件已从 V0.5.4 原地升级至 V0.5.5，并核验文件；新版学习体验待测试 |
+| Claude | Customize / 自定义 → Plugins / 插件 → Add marketplace / 添加市场 → 填入 `MagicCandy66/learning-companion` → 同步并安装 Learning Companion。 | 作者初步报告 V0.5.4 安装成功；新版同步与独立新对话验收待验证 |
+| Gemini | 优先尝试在 Task 中发送上述指令；若不可用，进入 Customise → Skills → Create → Upload，导入 [SKILL.md](skills/learning-companion/SKILL.md)。 | 作者初步报告 Task 安装成功；新对话持久化与新版更新待验证 |
 | 豆包工作 | 若当前版本支持新建或导入自定义技能，尝试发送上述指令，或通过官方入口导入 SKILL.md。 | 待验证 |
 | 其他 AI | 下载 [SKILL.md](skills/learning-companion/SKILL.md)，按该平台的技能导入规范操作；没有 Skills 功能时可临时上传或粘贴完整指令。 | 取决于平台；临时加载不等于正式安装 |
 
@@ -77,6 +77,32 @@ https://github.com/MagicCandy66/learning-companion
 ```
 
 如果连主题都没想清楚，可以直接说：**「我第一次使用 Learning Companion，请告诉我可以怎么用，并引导我开始一次学习。」** V0.5.5 会给出轻量的首次使用菜单；已有主题或链接时直接开始，不需要先填写表格。
+
+## 🔄 已安装？如何更新 Learning Companion
+
+GitHub 是源文件仓库。更新仓库并不意味着所有 AI 平台中的已安装技能都会自动更新。请优先更新现有技能，不重复创建，也不要先卸载旧版本。
+
+**通用更新指令（复制给 AI）：**
+
+```text
+请从 GitHub 更新我已安装的 Learning Companion 学习技能：
+https://github.com/MagicCandy66/learning-companion
+核心文件：skills/learning-companion/SKILL.md
+目标版本：V0.5.5
+
+请读取并核实源文件的版本，使用当前平台支持的方式原地更新已有技能，保留原有身份和配置，不创建重复技能。
+如果需要安装包，请从 Releases 选择对应版本；如果目标版本尚未发布，或无法更新，请说明实际情况，并引导我手动替换。
+完成后请核验技能管理中的实际版本或已加载文件，说明如何在新对话中调用。不要将临时读取或口头确认当成升级成功。
+```
+
+| 平台 | 更新方法 |
+| --- | --- |
+| ChatGPT | 使用对应版本的插件 ZIP，在 Plugin Creator 中明确要求更新原有私人插件；核验版本，不重复创建。 |
+| Claude | 若已从 GitHub 市场安装，尝试市场自动同步或手动同步；检查插件的实际版本，必要时通过平台支持的更新方式处理。 |
+| Gemini | 在 Task 中尝试通用更新指令；若无法更新，进入技能管理，使用可用的编辑或替换入口导入新版 SKILL.md。 |
+| 豆包工作 | 在技能管理中尝试更新原技能；若无自动更新能力，使用可用的编辑或导入入口。此方式仍待实测。 |
+
+升级后，在全新对话调用 Learning Companion，输入「我第一次使用 Learning Companion，请告诉我可以怎样开始学习。」检查是否出现轻量新手引导。然后给出一个明确主题，确认它能够直接进入学习，而不要求重复填写信息。版本核验与功能测试是两回事。
 
 ## 📚 你可以学什么
 
@@ -162,7 +188,9 @@ Try a podcast episode, a research paper, a new topic, a professional skill such 
 
 Save notes to Notion with an authorised connector, request a Feishu/Lark write using an available, authorized connector (new adapter guidance; untested), or export Markdown. The skill itself does not grant account access or guarantee synchronisation.
 
-Install options: [ChatGPT plugin ZIP](https://github.com/MagicCandy66/learning-companion/releases/download/v0.5.5/learning-companion-v0.5.5-plugin.zip) · Claude marketplace `MagicCandy66/learning-companion` · [portable SKILL.md](skills/learning-companion/SKILL.md). See the Chinese installation table above for platform-specific status; full cross-platform behaviour is not yet verified.
+**Already installed?** Ask your AI to update the existing Learning Companion skill from the same repository to v0.5.5, without creating a duplicate. Verify the installed version and try a fresh conversation. If automatic updates are unavailable, use your platform's supported edit/import mechanism or a matching release archive. A GitHub commit does not automatically update every platform.
+
+Install options: [ChatGPT plugin ZIP in Releases](https://github.com/MagicCandy66/learning-companion/releases) · Claude marketplace `MagicCandy66/learning-companion` · [portable SKILL.md](skills/learning-companion/SKILL.md). See the Chinese installation table above for platform-specific status; full cross-platform behaviour is not yet verified.
 
 ## 🧪 Public beta & feedback
 
